@@ -1,0 +1,561 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Preferences — Syllabi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1f956ff41b1d2a25===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4F46E5',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EEF2FF',
+        'on-primary-container': '#312E81',
+        'secondary': '#2563EB',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EFF6FF',
+        'on-secondary-container': '#1E3A8A',
+        'tertiary': '#7E3000',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFF7ED',
+        'on-tertiary-container': '#7C2D12',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'surface-container-high': '#CBD5E1',
+        'surface-container-highest': '#94A3B8',
+        'on-surface': '#1E293B',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+        'inverse-surface': '#1E293B',
+        'inverse-on-surface': '#F8FAFC',
+        'success': '#006E2D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BF0715',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-inverse-surface/40 z-30 hidden lg:hidden" onclick="toggleSidebar()"></div>
+
+    <!-- Persistent Desktop Sidebar / Collapsible Mobile Drawer -->
+    <aside id="app-sidebar" aria-label="Primary navigation" class="fixed inset-y-0 left-0 z-40 w-64 bg-surface-container-lowest border-r border-outline-variant min-h-screen flex flex-col justify-between transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-surface-enter ease-surface-enter">
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+            <span class="inline-flex items-center justify-center w-9 h-9 bg-primary text-on-primary rounded">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_stories</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Syllabi</span>
+          </a>
+          <button type="button" class="lg:hidden inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container-low" aria-label="Close navigation" onclick="toggleSidebar()">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Active Semester Pill -->
+        <div class="px-gutter-md py-gutter-sm bg-surface-container-low rounded border border-outline-variant flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Fall 2026</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">4 active courses</span>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">unfold_more</span>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="flex flex-col gap-gutter-xs" aria-label="Main menu">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Dashboard</span>
+          </a>
+          <a href="#calendar" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Study calendar</span>
+          </a>
+          <a href="#upload" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">upload_file</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Syllabi</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs bg-primary text-on-primary rounded-full font-label tabular-nums">
+              <span data-design-text-token="label-sm" class="text-label-sm">1</span>
+            </span>
+          </a>
+          <a href="#subjects" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Courses</span>
+          </a>
+          <a href="#analytics" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">insights</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Progress</span>
+          </a>
+          <a href="#assistant" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">AI assistant</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Preferences & Student Profile -->
+      <div class="p-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-md">
+        <a href="#preferences" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-label">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">tune</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">Study preferences</span>
+        </a>
+        <div class="flex items-center gap-gutter-sm px-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0">
+            AT
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Amina Tariq</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">B.S. Computer Science</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-gutter-md md:px-gutter-xl py-gutter-md">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <button type="button" class="lg:hidden inline-flex items-center justify-center w-9 h-9 bg-surface-container-lowest text-on-surface-variant border border-outline-variant rounded hover:bg-surface-container-low" aria-label="Open navigation" onclick="toggleSidebar()">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Study preferences</h1>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Configure availability, workload limits, and scheduling rules</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <!-- Notification Bell -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications (2 unread)" class="relative inline-flex items-center justify-center w-9 h-9 bg-surface-container-lowest text-on-surface-variant border border-outline-variant rounded hover:bg-surface-container-low hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-hidden="true" class="absolute top-1.5 right-1.5 inline-block w-2 h-2 bg-primary rounded-full"></span>
+            </button>
+
+            <!-- Primary CTA: Upload Syllabus (Matched verbatim to Dashboard shell) -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">upload_file</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Upload syllabus</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Preferences Content -->
+      <main class="flex-1 px-gutter-md md:px-gutter-xl py-gutter-lg">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left Column (8 cols): Availability, Session Structure, Course Priorities -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+            <!-- Section 1: Weekly Availability & Study Hours -->
+            <section aria-labelledby="availability-heading" data-component-id="card-pref-panel" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg shadow-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 id="availability-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Available study days &amp; hours</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">The AI scheduler only places study sessions inside your active windows.</p>
+                </div>
+                <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">calendar_today</span>
+              </header>
+
+              <!-- Preferred Study Days -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Preferred study days</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Preferred study days">
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="true" class="day-toggle px-gutter-md py-gutter-sm rounded border border-primary bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Mon</button>
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="true" class="day-toggle px-gutter-md py-gutter-sm rounded border border-primary bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Tue</button>
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="true" class="day-toggle px-gutter-md py-gutter-sm rounded border border-primary bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Wed</button>
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="true" class="day-toggle px-gutter-md py-gutter-sm rounded border border-primary bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Thu</button>
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="true" class="day-toggle px-gutter-md py-gutter-sm rounded border border-primary bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Fri</button>
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="true" class="day-toggle px-gutter-md py-gutter-sm rounded border border-primary bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Sat</button>
+                  <button type="button" onclick="toggleDay(this)" aria-pressed="false" class="day-toggle px-gutter-md py-gutter-sm rounded border border-outline-variant bg-surface-container-low text-on-surface-variant font-label text-label-md transition-colors duration-state-change">Sun</button>
+                </div>
+              </div>
+
+              <!-- Study Hours & Timezone -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Preferred start time</span>
+                  <select class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md focus:border-primary focus:ring-primary tabular-nums">
+                    <option value="08:00">08:00 AM</option>
+                    <option value="09:00" selected>09:00 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="14:00">02:00 PM</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Preferred end time</span>
+                  <select class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md focus:border-primary focus:ring-primary tabular-nums">
+                    <option value="19:00">07:00 PM</option>
+                    <option value="21:00" selected>09:00 PM</option>
+                    <option value="22:00">10:00 PM</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Time zone</span>
+                  <select class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                    <option value="America/Los_Angeles" selected>Pacific Time (PT)</option>
+                    <option value="America/New_York">Eastern Time (ET)</option>
+                    <option value="Asia/Karachi">Pakistan Time (PKT)</option>
+                    <option value="UTC">UTC</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <!-- Section 2: Daily Workload & Break Duration -->
+            <section aria-labelledby="workload-heading" data-component-id="card-pref-panel" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg shadow-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 id="workload-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Daily workload &amp; breaks</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Prevent burnout by capping daily study hours and setting session pacing.</p>
+                </div>
+                <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">timer</span>
+              </header>
+
+              <!-- Max Daily Workload Slider -->
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <label for="daily-workload-range" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Max daily workload</label>
+                  <span id="daily-workload-value" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">4.5 hrs / day</span>
+                </div>
+                <input id="daily-workload-range" type="range" min="1" max="8" step="0.5" value="4.5" oninput="updateWorkload(this.value)" class="w-full accent-primary cursor-pointer">
+                <div class="flex items-center justify-between text-on-surface-variant">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">1 hr (Light)</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">4 hrs (Balanced)</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">8 hrs (Intensive)</span>
+                </div>
+              </div>
+
+              <!-- Session & Break Cadence -->
+              <fieldset class="flex flex-col gap-gutter-sm">
+                <legend data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-gutter-xs">Session &amp; break duration</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                  <label class="p-gutter-md rounded border border-primary bg-primary-container cursor-pointer flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">Flexible blocks</span>
+                      <input type="radio" name="cadence" value="flexible" checked class="text-primary focus:ring-primary">
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary-container tabular-nums">45–60 min · 10 min break</span>
+                  </label>
+
+                  <label class="p-gutter-md rounded border border-outline-variant bg-surface-container-low cursor-pointer flex flex-col gap-gutter-xs hover:border-outline">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pomodoro</span>
+                      <input type="radio" name="cadence" value="pomodoro" class="text-primary focus:ring-primary">
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">25 min · 5 min break</span>
+                  </label>
+
+                  <label class="p-gutter-md rounded border border-outline-variant bg-surface-container-low cursor-pointer flex flex-col gap-gutter-xs hover:border-outline">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Deep focus</span>
+                      <input type="radio" name="cadence" value="deep" class="text-primary focus:ring-primary">
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">90 min · 15 min break</span>
+                  </label>
+                </div>
+              </fieldset>
+            </section>
+
+            <!-- Section 3: Subject Priorities & Exam Prep -->
+            <section aria-labelledby="priorities-heading" data-component-id="card-pref-panel" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg shadow-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 id="priorities-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Course priorities &amp; exam prep</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Higher priority courses receive earlier time slots and extra exam review blocks.</p>
+                </div>
+                <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">flag</span>
+              </header>
+
+              <div class="flex flex-col divide-y divide-outline-variant">
+                <!-- Course 1 -->
+                <div class="py-gutter-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="min-w-0">
+                    <span data-design-text-token="title-md" class="block font-title text-title-md text-on-surface">Algorithms &amp; Data Structures</span>
+                    <span data-design-text-token="mono-sm" class="block font-mono text-mono-sm text-on-surface-variant">CS-301 · Midterm Dec 6</span>
+                  </div>
+                  <select aria-label="Priority for CS-301" class="rounded border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md focus:border-primary focus:ring-primary shrink-0">
+                    <option value="high" selected>High priority</option>
+                    <option value="medium">Medium priority</option>
+                    <option value="low">Low priority</option>
+                  </select>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="py-gutter-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="min-w-0">
+                    <span data-design-text-token="title-md" class="block font-title text-title-md text-on-surface">Linear Algebra</span>
+                    <span data-design-text-token="mono-sm" class="block font-mono text-mono-sm text-on-surface-variant">MATH-204 · Quiz Dec 9</span>
+                  </div>
+                  <select aria-label="Priority for MATH-204" class="rounded border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md focus:border-primary focus:ring-primary shrink-0">
+                    <option value="high">High priority</option>
+                    <option value="medium" selected>Medium priority</option>
+                    <option value="low">Low priority</option>
+                  </select>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="py-gutter-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="min-w-0">
+                    <span data-design-text-token="title-md" class="block font-title text-title-md text-on-surface">Electromagnetism</span>
+                    <span data-design-text-token="mono-sm" class="block font-mono text-mono-sm text-on-surface-variant">PHYS-180 · Lab 5 Tomorrow</span>
+                  </div>
+                  <select aria-label="Priority for PHYS-180" class="rounded border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md focus:border-primary focus:ring-primary shrink-0">
+                    <option value="high" selected>High priority</option>
+                    <option value="medium">Medium priority</option>
+                    <option value="low">Low priority</option>
+                  </select>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="py-gutter-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="min-w-0">
+                    <span data-design-text-token="title-md" class="block font-title text-title-md text-on-surface">Technical Writing</span>
+                    <span data-design-text-token="mono-sm" class="block font-mono text-mono-sm text-on-surface-variant">ENG-210 · Final Paper Dec 14</span>
+                  </div>
+                  <select aria-label="Priority for ENG-210" class="rounded border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md focus:border-primary focus:ring-primary shrink-0">
+                    <option value="high">High priority</option>
+                    <option value="medium">Medium priority</option>
+                    <option value="low" selected>Low priority</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Exam Prep & Rescheduling Rules -->
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-col gap-gutter-sm">
+                <label data-component-id="checkbox-rule" data-component-type="checkbox" data-component-variant="checked" class="inline-flex items-center gap-gutter-sm cursor-pointer select-none">
+                  <input type="checkbox" checked class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary focus:ring-offset-0 shrink-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Start exam preparation blocks 7 days before test dates</span>
+                </label>
+
+                <label data-component-id="checkbox-rule" data-component-type="checkbox" data-component-variant="checked" class="inline-flex items-center gap-gutter-sm cursor-pointer select-none">
+                  <input type="checkbox" checked class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary focus:ring-offset-0 shrink-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Suggest rescheduling for missed tasks without shifting deadlines</span>
+                </label>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column (4 cols): Capacity Summary + Notification Preferences -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-lg">
+
+            <!-- Schedule Capacity Summary & Save Card -->
+            <section aria-labelledby="capacity-heading" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+              <header>
+                <h2 id="capacity-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Weekly capacity</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Estimated time available for AI scheduling</p>
+              </header>
+
+              <div class="p-gutter-md bg-surface-container-low rounded flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Total weekly cap</span>
+                  <span id="weekly-cap-value" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">27.0 hrs</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Active study days</span>
+                  <span id="active-days-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">6 days / week</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Break buffer</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">10 min / session</span>
+                </div>
+              </div>
+
+              <div id="save-banner" class="hidden p-gutter-sm bg-success-container text-on-success-container rounded flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">Preferences saved and calendar updated.</span>
+              </div>
+
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="savePreferences()" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg">Save preferences</span>
+                </button>
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-surface-container-lowest text-on-surface border border-outline-variant rounded font-label hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg">Reset to defaults</span>
+                </button>
+              </footer>
+            </section>
+
+            <!-- Notification Channels -->
+            <section aria-labelledby="notifications-heading" data-component-id="card-side-panel" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+              <header>
+                <h2 id="notifications-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Reminder channels</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Choose where deadline and session alerts appear</p>
+              </header>
+
+              <fieldset aria-labelledby="notifications-heading" data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" name="notifications" value="in-app" checked class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary focus:ring-offset-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">In-app notifications</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" name="notifications" value="email" checked class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary focus:ring-offset-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Email reminders</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" name="notifications" value="browser" class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary focus:ring-offset-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Browser push alerts</span>
+                </label>
+              </fieldset>
+
+              <label class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Default deadline lead time</span>
+                <select class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                  <option value="24h" selected>24 hours before deadline</option>
+                  <option value="48h">48 hours before deadline</option>
+                  <option value="1h">1 hour before session</option>
+                </select>
+              </label>
+            </section>
+
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    var currentDailyHours = 4.5;
+
+    function toggleSidebar() {
+      var sidebar = document.getElementById('app-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      if (!sidebar || !backdrop) return;
+      var isHidden = sidebar.classList.contains('-translate-x-full');
+      if (isHidden) {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    function toggleDay(btn) {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      if (pressed) {
+        btn.classList.remove('border-primary', 'bg-primary-container', 'text-on-primary-container');
+        btn.classList.add('border-outline-variant', 'bg-surface-container-low', 'text-on-surface-variant');
+      } else {
+        btn.classList.add('border-primary', 'bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('border-outline-variant', 'bg-surface-container-low', 'text-on-surface-variant');
+      }
+      recalculateCapacity();
+    }
+
+    function updateWorkload(val) {
+      currentDailyHours = parseFloat(val);
+      var label = document.getElementById('daily-workload-value');
+      if (label) label.textContent = currentDailyHours.toFixed(1) + ' hrs / day';
+      recalculateCapacity();
+    }
+
+    function recalculateCapacity() {
+      var activeDays = document.querySelectorAll('.day-toggle[aria-pressed="true"]').length;
+      var total = (activeDays * currentDailyHours).toFixed(1);
+      var capEl = document.getElementById('weekly-cap-value');
+      var daysEl = document.getElementById('active-days-count');
+      if (capEl) capEl.textContent = total + ' hrs';
+      if (daysEl) daysEl.textContent = activeDays + ' days / week';
+    }
+
+    function savePreferences() {
+      var banner = document.getElementById('save-banner');
+      if (banner) banner.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Syllabi",
+  "description": "AI-powered academic study planner, syllabus parser, and scheduling dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
